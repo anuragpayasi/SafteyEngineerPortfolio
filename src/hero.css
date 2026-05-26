@@ -1,0 +1,7 @@
+.hero-img {
+  will-change: transform;
+}
+
+.hero-gsap {
+  will-change: transform, opacity;
+}
