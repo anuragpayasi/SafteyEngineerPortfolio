@@ -16,7 +16,7 @@ export default function Skills() {
   return (
     <section
       id="skills"
-      className="w-full bg-[#1E1E1E] text-white py-24 px-6 md:px-10"
+      className="w-full bg-[#0D0F10] text-white py-24 px-6 md:px-10"
     >
       <div className="max-w-7xl mx-auto">
 

@@ -2,7 +2,7 @@ import { motion } from "framer-motion";
 
 export default function Hero() {
   return (
-    <section className=" min-h-screen w-full bg-[#1E1E1E] overflow-hidden pt-28">
+    <section className=" min-h-screen w-full bg-[#111314] overflow-hidden pt-28">
       
       {/* --- Floating Background Beams --- */}
       {/* <div className="absolute inset-0 opacity-[0.18] pointer-events-none">
@@ -43,8 +43,8 @@ export default function Hero() {
             </motion.a>
 
             <motion.a
-              whileHover={{ scale: 1.05 }}
-              className="px-6 py-3 border border-[#FFD600] text-[#FFD600] rounded-lg font-semibold hover:bg-[#FFD600] hover:text-black transition"
+              whileHover={{ scale: 1.02 }}
+              className="px-6 py-3 border border-[#b0971b] text-[#87782b] rounded-lg font-semibold hover:bg-[#847111] hover:text-black transition"
             >
               Contact Me
             </motion.a>
@@ -83,14 +83,14 @@ export default function Hero() {
           <div className="absolute inset-0 bg-[#FFD600] opacity-20 blur-[120px] rounded-full"></div>
 
           {/* Main Image Placeholder */}
-          <div className="relative w-full flex justify-center">
+          <div className="relative w-full flex justify-center ">
             <motion.div
               initial={{ scale: 0.8, opacity: 0 }}
               animate={{ scale: 1, opacity: 1 }}
               transition={{ duration: 1 }}
-              className="w-[340px] h-[440px] bg-[#0F0F0F] border border-gray-700 rounded-2xl flex items-center justify-center text-gray-500"
+              className="w-[340px] h-[440px] bg-[#0F0F0F] border border-gray-700 rounded-2xl flex items-center justify-center text-gray-500 "
             >
-              Your Photo Here
+             <img className="rounded-3xl" src="https://i.pinimg.com/736x/db/c5/82/dbc582cb4a5ef9df9fc7e82e283947b2.jpg" alt="" />
             </motion.div>
           </div>
 

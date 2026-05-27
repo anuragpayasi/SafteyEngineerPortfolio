@@ -5,7 +5,7 @@ export default function About() {
   return (
     <section
       id="about"
-      className="w-full bg-[#1E1E1E] text-white py-24 px-6 md:px-10"
+      className="w-full bg-[#111314] text-white py-24 px-6 md:px-10"
     >
       <div className="max-w-7xl mx-auto grid md:grid-cols-2 gap-14 items-center">
 
@@ -24,7 +24,7 @@ export default function About() {
         >
           <div className="relative w-72 h-72 md:w-96 md:h-96 rounded-xl overflow-hidden border border-[#2962FF]/30 shadow-xl shadow-black/40">
             <img
-              src="/your-image.jpg"
+              src="https://i.pinimg.com/736x/7c/25/74/7c25747aa214fa6eedec7cd13bf06a64.jpg"
               alt="HSE Engineer"
               className="w-full h-full object-cover"
             />

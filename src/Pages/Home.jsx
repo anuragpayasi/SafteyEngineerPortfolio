@@ -9,6 +9,7 @@ import Certifications from '../Components/Certifications'
 import SafetyKPI from '../Components/SafetyKPI'
 import Feedback from '../Components/Feedback'
 import Contact from '../Components/Contact'
+import Footer from '../Components/Footer'
 
 
 
@@ -26,6 +27,7 @@ const Home = () => {
       <SafetyKPI/>
       <Feedback/>
       <Contact/>
+      <Footer/>
     </>
   )
 }
