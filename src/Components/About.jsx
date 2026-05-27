@@ -9,6 +9,11 @@ export default function About() {
     >
       <div className="max-w-7xl mx-auto grid md:grid-cols-2 gap-14 items-center">
 
+        
+
+
+
+
         {/* Left Image / Illustration */}
         <motion.div
           initial={{ opacity: 0, x: -40 }}

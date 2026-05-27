@@ -2,19 +2,19 @@ import { motion } from "framer-motion";
 
 export default function Hero() {
   return (
-    <section className="relative min-h-screen w-full bg-[#1E1E1E] overflow-hidden pt-24">
+    <section className=" min-h-screen w-full bg-[#1E1E1E] overflow-hidden pt-28">
       
       {/* --- Floating Background Beams --- */}
-      <div className="absolute inset-0 opacity-[0.18] pointer-events-none">
+      {/* <div className="absolute inset-0 opacity-[0.18] pointer-events-none">
         <div className="absolute top-0 left-1/3 w-[80%] h-[80%] bg-[#2962FF] blur-[160px] rounded-full"></div>
         <div className="absolute bottom-0 right-1/4 w-[70%] h-[70%] bg-[#00C853] blur-[160px] rounded-full"></div>
-      </div>
+      </div> */}
 
       {/* --- Industrial Grid --- */}
-      <div className="absolute inset-0 bg-[linear-gradient(rgba(255,255,255,0.04)_1px,transparent_1px),linear-gradient(90deg,rgba(255,255,255,0.04)_1px,transparent_1px)] bg-[size:60px_60px]"></div>
+      {/* <div className="absolute inset-0 bg-[linear-gradient(rgba(255,255,255,0.04)_1px,transparent_1px),linear-gradient(90deg,rgba(255,255,255,0.04)_1px,transparent_1px)] bg-[size:60px_60px]"></div> */}
 
       {/* --- Content Wrapper --- */}
-      <div className="relative z-10 max-w-7xl mx-auto px-6 md:px-12 flex flex-col md:flex-row items-center">
+      <div className="relative z-10 max-w-7xl mx-auto px-6 md:px-6 flex flex-col md:flex-row items-center">
 
         {/* LEFT TEXT BLOCK */}
         <motion.div
@@ -23,8 +23,8 @@ export default function Hero() {
           transition={{ duration: 0.9, ease: "easeOut" }}
           className="md:w-1/2"
         >
-          <h1 className="text-5xl md:text-7xl font-bold leading-tight tracking-tight text-white">
-            <span className="text-[#FFD600]">HSE Safety</span> Engineer
+          <h1 className="text-5xl md:text-6xl font-bold leading- tracking-tight text-white">
+            <span className="text-[#FFD600]">  I am Vipin Shukla </span> <br /><span className="text-5xl">HSE Safety Engineer</span>
           </h1>
 
           <p className="mt-6 text-lg text-gray-300 leading-relaxed">
@@ -36,8 +36,8 @@ export default function Hero() {
           {/* --- Buttons --- */}
           <div className="mt-8 flex gap-4">
             <motion.a
-              whileHover={{ scale: 1.05 }}
-              className="px-6 py-3 bg-[#2962FF] text-white rounded-lg font-semibold shadow-lg hover:bg-blue-700"
+              whileHover={{ scale: 1.02 }}
+              className="px-6 py-3 bg-[#536ebb] border border-transparent text-white rounded-lg font-semibold shadow-lg hover:border hover:border-[#536ebb] hover:bg-transparent"
             >
               View My Work
             </motion.a>
